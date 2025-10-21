@@ -1,7 +1,8 @@
 import type React from "react"
 import type { Metadata } from "next"
 import { Inter } from "next/font/google"
-import { ThemeProvider, Navbar } from "@/modules/shared/components"
+import {  Navbar } from "@/modules/shared/components"
+import { ThemeProvider } from "@/lib/theme-provider"
 import "./globals.css"
 
 const inter = Inter({ subsets: ["latin"] })
