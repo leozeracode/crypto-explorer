@@ -10,7 +10,7 @@ const inter = Inter({ subsets: ["latin"] })
 export const metadata: Metadata = {
   title: "CryptoVault - Cryptocurrency Explorer",
   description: "Track and explore cryptocurrency prices in real-time",
-  generator: "v0.app",
+  generator: "Next.js",
 }
 
 export default function RootLayout({
